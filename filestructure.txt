@@ -1,0 +1,97 @@
+|-- .htaccess
+|-- app
+    |-- controllers
+        |-- AdminAssignmentsController.php
+        |-- AdminClassesController.php
+        |-- AdminController.php
+        |-- AdminLeavesController.php
+        |-- AdminStudentsController.php
+        |-- AdminSubjectsController.php
+        |-- AdminTeachersController.php
+        |-- AdminUsersController.php
+        |-- AuthController.php
+        |-- HomeController.php
+        |-- StudentController.php
+        |-- TeacherAttendanceController.php
+        |-- TeacherController.php
+    |-- core
+        |-- Auth.php
+        |-- Csrf.php
+        |-- Router.php
+        |-- View.php
+    |-- models
+        |-- Attendance.php
+        |-- ClassModel.php
+        |-- LeaveRequest.php
+        |-- Notification.php
+        |-- Role.php
+        |-- Student.php
+        |-- Subject.php
+        |-- Teacher.php
+        |-- TeacherSubject.php
+        |-- User.php
+    |-- views
+        |-- admin
+            |-- assignments
+                |-- index.php
+            |-- classes
+                |-- create.php
+                |-- edit.php
+                |-- index.php
+                |-- trash.php
+            |-- dashboard.php
+            |-- leaves
+                |-- index.php
+            |-- students
+                |-- create.php
+                |-- index.php
+                |-- trash.php
+            |-- subjects
+                |-- create.php
+                |-- edit.php
+                |-- index.php
+                |-- trash.php
+            |-- teachers
+                |-- create.php
+                |-- index.php
+                |-- trash.php
+            |-- users
+                |-- create.php
+                |-- edit.php
+                |-- index.php
+                |-- trash.php
+        |-- auth
+            |-- login.php
+        |-- home.php
+        |-- layouts
+            |-- dashboard.php
+            |-- main.php
+        |-- student
+            |-- attendance.php
+            |-- dashboard.php
+            |-- leaves.php
+            |-- notifications.php
+        |-- teacher
+            |-- attendance
+                |-- form.php
+                |-- index.php
+            |-- dashboard.php
+            |-- reports.php
+|-- config
+    |-- config.php
+    |-- db.php
+|-- database
+    |-- schema.sql
+|-- index.php
+|-- output_file.sql
+|-- public
+    |-- .htaccess
+    |-- assets
+        |-- css
+            |-- app.css
+        |-- favicon.svg
+        |-- js
+    |-- index.php
+|-- README.md
+|-- routes
+    |-- web.php

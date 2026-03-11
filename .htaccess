@@ -1,0 +1,10 @@
+Options -Indexes
+RewriteEngine On
+
+# Serve public assets when the project is hosted from the repo root.
+RewriteRule ^assets/(.*)$ public/assets/$1 [L,NC]
+
+# Front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
